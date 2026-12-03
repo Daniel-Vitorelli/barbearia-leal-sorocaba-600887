@@ -1,2 +1,3 @@
-# barbearia-leal-sorocaba-600887
-Barbearia em Jardim Maria do Carmo, Sorocaba - site oficial
+# Barbearia Leal Sorocaba
+
+Site gerado com dados publicos do Google Maps. Layout: Barbearia.
